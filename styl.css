@@ -1,0 +1,45 @@
+body {
+    background-color: #f5f4f7;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #34304a;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    padding: 10px;
+}
+
+.btn-primary {
+    background-color: #7660a8;
+    border-color: #7660a8;
+}
+
+.btn-primary:hover {
+    background-color: #604b91;
+}
+
+.btn-secondary {
+    background-color: #a17d82;
+    border-color: #a17d82;
+}
+
+.btn-secondary:hover {
+    background-color: #89666b;
+}
+
+h5 {
+    color: #34304a;
+}
+
+#studentsList p,
+#report p {
+    margin-top: 10px;
+}
